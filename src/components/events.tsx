@@ -7,27 +7,27 @@ import { Container, Section, SectionHeader } from "@/components/section";
 const events = [
   {
     icon: Cake,
-    title: "Birthday parties",
-    text: "Format festa con gare a eliminazione, podio e foto sullo scoreboard. Adatto da 8 anni in su (con briefing).",
+    title: "Feste di compleanno",
+    text: "Formato festa con gare a eliminazione, podio e foto sul tabellone. Adatto da 8 anni in su (con briefing).",
     tag: "Compleanni",
   },
   {
     icon: Briefcase,
-    title: "Corporate events",
-    text: "Team building competitivo: squadre, KPI divertenti, classifica live e debrief. Ideale per 10–40 persone.",
+    title: "Eventi aziendali",
+    text: "Eventi di team competitivi: squadre, sfide divertenti, classifica live e riepilogo finale. Ideale per 10–40 persone.",
     tag: "Aziende",
   },
   {
     icon: Heart,
-    title: "Couples & tourists",
-    text: "Sessioni brevi walk-in, duello 1v1 e pacchetti turistici. Multilingua IT/EN per flussi esteri a Bari.",
+    title: "Coppie e turisti",
+    text: "Sessioni brevi senza prenotazione, duello 1v1 e pacchetti turistici. Accoglienza in italiano e inglese a Bari.",
     tag: "Turismo",
   },
   {
     icon: Users,
-    title: "Groups & gamers",
-    text: "Amici, clan, streamer nights ed eventi esports locali. Arena pronta per contenuti social e replay.",
-    tag: "Community",
+    title: "Gruppi e appassionati",
+    text: "Amici, clan e serate competitive. Arena pronta per contenuti social e replay.",
+    tag: "Gruppi",
   },
 ];
 
@@ -36,9 +36,9 @@ export function Events() {
     <Section id="events">
       <Container>
         <SectionHeader
-          eyebrow="Events"
-          title="Compleanni, aziende, turisti, gamer"
-          description="Stessi cockpit e stessa pista, format diversi. Ogni evento alimenta classifiche e passaparola."
+          eyebrow="Eventi"
+          title="Compleanni, aziende, turisti, appassionati"
+          description="Stessi cockpit e stessa pista, formati diversi. Ogni evento alimenta classifiche e passaparola."
         />
         <div className="grid gap-6 md:grid-cols-2">
           {events.map((event, i) => (

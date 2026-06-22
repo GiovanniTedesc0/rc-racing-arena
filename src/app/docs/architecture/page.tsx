@@ -10,11 +10,11 @@ export default function ArchitecturePage() {
           ← Torna alla landing
         </Link>
         <h1 className="mt-6 font-display text-4xl font-bold uppercase text-white">
-          Software Architecture
+          Architettura software
         </h1>
         <p className="mt-4 text-muted-foreground">
-          Documentazione completa dell&apos;ecosystem software RC Racing Arena:
-          MVP, tech stack, database, API, microservices, roadmap, rischi e
+          Documentazione completa dell&apos;ecosistema software RC Racing Arena:
+          MVP, stack tecnologico, database, API, microservizi, roadmap, rischi e
           monetizzazione.
         </p>
         <div className="mt-8 rounded-2xl border border-border bg-card/50 p-6">
@@ -23,19 +23,19 @@ export default function ArchitecturePage() {
             <code className="text-accent">docs/ARCHITECTURE.md</code> nel repository.
           </p>
           <ul className="mt-4 list-inside list-disc space-y-2 text-sm text-foreground">
-            <li>MVP architecture & system diagram</li>
-            <li>Recommended tech stack (Next.js, PostgreSQL, Redis, Stripe)</li>
-            <li>Database schema (users, bookings, sessions, laps, leaderboards)</li>
-            <li>REST + WebSocket API design</li>
-            <li>Microservices evolution path</li>
-            <li>Roadmap MVP → commercial launch</li>
-            <li>Risks & mitigations</li>
-            <li>Monetization (sessions, events, membership, tournaments)</li>
-            <li>Mobile app & QR login concept</li>
+            <li>Architettura MVP e diagramma di sistema</li>
+            <li>Stack consigliato (Next.js, PostgreSQL, Redis, Stripe)</li>
+            <li>Schema database (utenti, prenotazioni, sessioni, giri, classifiche)</li>
+            <li>Design API REST + WebSocket</li>
+            <li>Evoluzione verso microservizi</li>
+            <li>Roadmap MVP → lancio commerciale</li>
+            <li>Rischi e mitigazioni</li>
+            <li>Monetizzazione (sessioni, eventi, abbonamenti, tornei)</li>
+            <li>App mobile e accesso con QR</li>
           </ul>
         </div>
         <Button asChild className="mt-8">
-          <Link href="/">Join the Waiting List</Link>
+          <Link href="/">Iscriviti alla lista d&apos;attesa</Link>
         </Button>
       </Container>
     </div>

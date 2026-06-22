@@ -13,23 +13,23 @@ const orbitron = Orbitron({
 });
 
 export const metadata: Metadata = {
-  title: "RC Racing Arena Bari | Drive Real Cars. Race Real People.",
+  title: "RC Racing Arena Bari | Guida auto vere. Sfida piloti veri.",
   description:
-    "The first immersive RC racing arena in Italy. Sit in a pro simulator cockpit and drive real remote-controlled cars on a physical track through live onboard camera. Join the waiting list in Bari.",
+    "La prima arena RC immersiva in Italia. Siediti in un cockpit professionale e guida auto radiocomandate reali su una pista fisica. Iscriviti alla lista d'attesa a Bari.",
   keywords: [
     "RC racing",
-    "racing arena",
+    "arena racing",
     "Bari",
-    "simulator",
-    "esports",
+    "simulatori",
     "motorsport",
-    "team building",
-    "birthday party",
+    "eventi aziendali",
+    "festa compleanno",
+    "lista attesa",
   ],
   openGraph: {
-    title: "RC Racing Arena — Drive Real Cars. Race Real People.",
+    title: "RC Racing Arena — Guida auto vere. Sfida piloti veri.",
     description:
-      "The first immersive RC racing arena in Italy. Real cars. Real tracks. Real competition.",
+      "La prima arena RC immersiva in Italia. Auto vere, pista vera, competizione vera.",
     locale: "it_IT",
     type: "website",
   },

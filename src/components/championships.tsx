@@ -7,21 +7,21 @@ import { Container, Section, SectionHeader } from "@/components/section";
 const formats = [
   {
     icon: Crown,
-    title: "Monthly Championship",
-    text: "Classifica mensile con finale live in arena. Premi, trofei digitali e status Founding Member.",
+    title: "Campionato mensile",
+    text: "Classifica mensile con finale in diretta in arena. Premi, trofei digitali e traguardi esclusivi sul profilo pilota.",
     price: "da 25€ / sessione",
   },
   {
     icon: Swords,
-    title: "Head-to-head & Team races",
-    text: "Duello 1v1, gare a squadre e relay. Perfetto per gruppi competitivi.",
+    title: "Duello e gare di squadra",
+    text: "Duello 1v1, gare a squadre e staffette. Perfetto per gruppi competitivi.",
     price: "pacchetti gruppo",
   },
   {
     icon: Users2,
-    title: "Membership",
-    text: "Abbonamento mensile con sessioni incluse, accesso prioritario ai tornei e sconti eventi.",
-    price: "49€ / mese · placeholder",
+    title: "Abbonamento",
+    text: "Piano mensile con sessioni incluse, accesso prioritario ai tornei e sconti eventi.",
+    price: "da 49€ / mese",
   },
 ];
 
@@ -30,9 +30,9 @@ export function Championships() {
     <Section id="championships" className="border-t border-white/5 bg-secondary/20">
       <Container>
         <SectionHeader
-          eyebrow="Championships"
-          title="Tornei, membership, ritorno garantito"
-          description="Il modello di business punta su competizione ripetibile: classifiche, campionati e community di piloti."
+          eyebrow="Campionati"
+          title="Tornei, abbonamenti, ritorno garantito"
+          description="Competizione ripetibile: classifiche, campionati e comunità di piloti che tornano a migliorare."
         />
         <div className="grid gap-6 lg:grid-cols-3">
           {formats.map((item, i) => (

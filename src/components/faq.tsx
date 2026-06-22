@@ -11,27 +11,27 @@ import { Container, Section, SectionHeader } from "@/components/section";
 const faqs = [
   {
     q: "Guido un'auto reale o un videogioco?",
-    a: "Un'auto radiocomandata reale su una pista fisica. Il volante e i pedali del cockpit controllano l'auto; tu vedi il feed live della telecamera onboard.",
+    a: "Un'auto radiocomandata reale su una pista fisica. Il volante e i pedali del cockpit controllano l'auto; tu vedi il flusso live della telecamera a bordo.",
   },
   {
-    q: "Serve esperienza di guida o gaming?",
+    q: "Serve esperienza di guida o con i videogiochi?",
     a: "No. Briefing rapido incluso. I principianti partono subito; i piloti esperti competono su consistenza e miglior giro.",
   },
   {
     q: "Quante persone possono giocare insieme?",
-    a: "Fino a 6 postazioni in parallelo (MVP). Format team race e tornei fino a 20+ partecipanti con turni.",
+    a: "Fino a 6 postazioni in parallelo. Gare a squadre e tornei fino a 20+ partecipanti con turni.",
   },
   {
     q: "C'è una classifica e un profilo pilota?",
-    a: "Sì. Account, QR login, lap time, statistiche, achievement, replay e campionati mensili sono parte del software ecosystem.",
+    a: "Sì. Account, accesso con QR, tempi sul giro, statistiche, traguardi, replay e campionati mensili fanno parte dell'esperienza.",
   },
   {
     q: "Quando aprite a Bari?",
-    a: "Stiamo validando interesse e location. Iscriviti alla waiting list per accesso anticipato e status Founding Member.",
+    a: "Stiamo validando interesse e location. Iscriviti alla lista d'attesa per essere tra i primi a prenotare quando apriamo.",
   },
   {
     q: "Posso prenotare feste o eventi aziendali?",
-    a: "Sì. Compila il form indicando 'Evento privato' o 'Corporate' — ti contattiamo con pacchetti dedicati.",
+    a: "Sì. Compila il form indicando 'Festa / compleanno' o 'Evento aziendale' — ti contattiamo con pacchetti dedicati.",
   },
 ];
 
@@ -40,9 +40,9 @@ export function FAQ() {
     <Section id="faq" className="border-t border-white/5 bg-secondary/20">
       <Container>
         <SectionHeader
-          eyebrow="FAQ"
-          title="Domande frequenti"
-          description="Tutto quello che devi sapere prima di salire in cockpit."
+          eyebrow="Domande frequenti"
+          title="Tutto quello che devi sapere"
+          description="Prima di salire in cockpit: risposte rapide sul funzionamento e sulle prenotazioni."
         />
         <Accordion type="single" collapsible className="mx-auto max-w-3xl">
           {faqs.map((item, i) => (

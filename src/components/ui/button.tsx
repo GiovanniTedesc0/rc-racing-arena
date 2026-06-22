@@ -9,7 +9,9 @@ const buttonVariants = cva(
     variants: {
       variant: {
         default:
-          "bg-primary text-primary-foreground hover:brightness-110 glow-red",
+          "bg-primary text-primary-foreground hover:brightness-110 glow-primary",
+        cta:
+          "bg-gradient-to-r from-primary via-[#ff3b1f] to-accent font-bold text-white shadow-xl shadow-primary/35 ring-2 ring-white/10 hover:scale-[1.02] hover:shadow-primary/50 hover:brightness-110 active:scale-[0.98]",
         secondary:
           "border border-border bg-secondary/80 text-secondary-foreground hover:border-accent/50 hover:bg-secondary",
         ghost: "text-foreground hover:bg-white/5",
@@ -19,6 +21,8 @@ const buttonVariants = cva(
         size: {
           default: "h-11 px-6",
           lg: "h-12 px-8 text-base",
+          xl: "h-14 px-10 text-base font-bold sm:text-lg",
+          "2xl": "h-16 px-12 text-lg font-bold sm:px-14 sm:text-xl",
           sm: "h-9 px-4 text-xs",
         },
     },

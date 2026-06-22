@@ -19,15 +19,15 @@ export function Footer() {
               Come funziona
             </Link>
             <Link href="#waitlist" className="hover:text-white">
-              Waiting list
+              Lista d&apos;attesa
             </Link>
             <Link href="/docs/architecture" className="hover:text-white">
-              Architecture
+              Architettura
             </Link>
           </div>
         </div>
         <p className="mt-8 text-center text-xs text-muted-foreground">
-          © {new Date().getFullYear()} RC Racing Arena. Drive Real Cars. Race Real People.
+          © {new Date().getFullYear()} RC Racing Arena · Guida auto vere. Sfida piloti veri.
         </p>
       </Container>
     </footer>
