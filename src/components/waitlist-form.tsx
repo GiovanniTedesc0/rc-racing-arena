@@ -77,8 +77,9 @@ export function WaitlistForm() {
           <span className="text-gradient">degli altri</span>
         </h2>
         <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-muted-foreground">
-          Stiamo validando l&apos;interesse a Bari. Iscriviti gratis: ci serve capire
-          quante persone vogliono provare questa esperienza prima dell&apos;apertura.
+          Stiamo validando interesse e disponibilità a pagare a Bari. Iscriviti gratis:
+          ci serve capire quante persone vogliono provare questa esperienza e a quale
+          prezzo, prima dell&apos;apertura.
         </p>
 
         <div className="mx-auto mt-8 inline-flex items-center gap-2 rounded-full border border-accent/30 bg-accent/10 px-5 py-2.5 text-sm font-semibold text-accent">
@@ -173,6 +174,47 @@ export function WaitlistForm() {
                     <option value="birthday">Festa / compleanno</option>
                     <option value="corporate">Evento aziendale</option>
                     <option value="membership">Abbonamento</option>
+                  </select>
+                </div>
+                <div>
+                  <Label htmlFor="price_range" className="text-sm">
+                    Quanto pagheresti? *
+                  </Label>
+                  <select
+                    id="price_range"
+                    name="price_range"
+                    required
+                    defaultValue=""
+                    className="mt-2 flex h-12 w-full rounded-xl border border-border bg-background/80 px-4 text-base"
+                  >
+                    <option value="" disabled>
+                      Seleziona una fascia
+                    </option>
+                    <option value="10-15">10–15 €</option>
+                    <option value="15-20">15–20 €</option>
+                    <option value="20-25">20–25 €</option>
+                    <option value="25-30">25–30 €</option>
+                    <option value="30+">30 €+</option>
+                  </select>
+                </div>
+                <div>
+                  <Label htmlFor="group_size" className="text-sm">
+                    Con quante persone verresti? *
+                  </Label>
+                  <select
+                    id="group_size"
+                    name="group_size"
+                    required
+                    defaultValue=""
+                    className="mt-2 flex h-12 w-full rounded-xl border border-border bg-background/80 px-4 text-base"
+                  >
+                    <option value="" disabled>
+                      Seleziona il gruppo
+                    </option>
+                    <option value="solo">Da solo</option>
+                    <option value="2-3">2–3 persone</option>
+                    <option value="4-6">4–6 persone</option>
+                    <option value="6+">6+ persone</option>
                   </select>
                 </div>
               </div>
