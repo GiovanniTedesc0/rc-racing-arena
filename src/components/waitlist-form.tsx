@@ -16,6 +16,88 @@ const perks = [
   "Zero spam — solo aggiornamenti utili",
 ];
 
+const priceOptions = [
+  { value: "10-15", label: "10–15 €" },
+  { value: "15-20", label: "15–20 €" },
+  { value: "20-25", label: "20–25 €" },
+  { value: "25-30", label: "25–30 €" },
+  { value: "30", label: "30 €" },
+];
+
+const groupOptions = [
+  { value: "solo", label: "Da solo" },
+  { value: "2", label: "2 persone" },
+  { value: "3-4", label: "3–4 persone" },
+  { value: "5-6", label: "5–6 persone" },
+  { value: "6+", label: "6+" },
+];
+
+const bookingOptions = [
+  { value: "definitely", label: "Sicuramente sì" },
+  { value: "probably", label: "Probabilmente sì" },
+  { value: "maybe", label: "Forse" },
+  { value: "curious", label: "Solo curioso" },
+];
+
+const zoneOptions = [
+  { value: "bari", label: "Bari" },
+  { value: "modugno", label: "Modugno" },
+  { value: "bitonto", label: "Bitonto" },
+  { value: "molfetta", label: "Molfetta" },
+  { value: "altro", label: "Altro" },
+];
+
+type SelectFieldProps = {
+  id: string;
+  name: string;
+  label: string;
+  options: { value: string; label: string }[];
+  required?: boolean;
+  optional?: boolean;
+  placeholder: string;
+};
+
+const selectClassName =
+  "mt-2 flex h-12 w-full rounded-xl border border-border bg-background/80 px-4 text-base";
+
+function SelectField({
+  id,
+  name,
+  label,
+  options,
+  required,
+  optional,
+  placeholder,
+}: SelectFieldProps) {
+  return (
+    <div>
+      <Label htmlFor={id} className="text-sm">
+        {label}
+        {required && " *"}
+        {optional && (
+          <span className="font-normal text-muted-foreground"> (opzionale)</span>
+        )}
+      </Label>
+      <select
+        id={id}
+        name={name}
+        required={required}
+        defaultValue=""
+        className={selectClassName}
+      >
+        <option value="" disabled>
+          {placeholder}
+        </option>
+        {options.map((option) => (
+          <option key={option.value} value={option.value}>
+            {option.label}
+          </option>
+        ))}
+      </select>
+    </div>
+  );
+}
+
 export function WaitlistForm() {
   const [loading, setLoading] = useState(false);
   const [success, setSuccess] = useState(false);
@@ -123,11 +205,11 @@ export function WaitlistForm() {
               className="rounded-3xl border-2 border-accent/25 bg-card/70 p-8 text-left shadow-2xl shadow-accent/10 backdrop-blur md:p-10"
             >
               <p className="text-center font-display text-sm font-bold uppercase tracking-wider text-accent">
-                Iscriviti in 30 secondi
+                Iscriviti in 1 minuto
               </p>
               <p className="mt-2 text-center text-sm text-muted-foreground">
-                Compila il form — ti contattiamo solo per l&apos;apertura e lo sconto
-                di lancio.
+                Poche domande per capire se e come aprire a Bari — ti contattiamo
+                solo per l&apos;apertura e lo sconto di lancio.
               </p>
 
               <div className="mt-8 space-y-5">
@@ -146,7 +228,10 @@ export function WaitlistForm() {
                 </div>
                 <div>
                   <Label htmlFor="name" className="text-sm">
-                    Nome
+                    Nome{" "}
+                    <span className="font-normal text-muted-foreground">
+                      (opzionale)
+                    </span>
                   </Label>
                   <Input
                     id="name"
@@ -155,63 +240,42 @@ export function WaitlistForm() {
                     className="mt-2 h-12 text-base"
                   />
                 </div>
-                <div>
-                  <Label htmlFor="interest" className="text-sm">
-                    Interesse principale
-                  </Label>
-                  <select
-                    id="interest"
-                    name="interest"
-                    className="mt-2 flex h-12 w-full rounded-xl border border-border bg-background/80 px-4 text-base"
-                  >
-                    <option value="casual">Sessioni casuali</option>
-                    <option value="tournament">Tornei / competizione</option>
-                    <option value="birthday">Festa / compleanno</option>
-                    <option value="corporate">Evento aziendale</option>
-                    <option value="membership">Abbonamento</option>
-                  </select>
-                </div>
-                <div>
-                  <Label htmlFor="price_range" className="text-sm">
-                    Quanto pagheresti? *
-                  </Label>
-                  <select
-                    id="price_range"
-                    name="price_range"
-                    required
-                    defaultValue=""
-                    className="mt-2 flex h-12 w-full rounded-xl border border-border bg-background/80 px-4 text-base"
-                  >
-                    <option value="" disabled>
-                      Seleziona una fascia
-                    </option>
-                    <option value="10-15">10–15 €</option>
-                    <option value="15-20">15–20 €</option>
-                    <option value="20-25">20–25 €</option>
-                    <option value="25-30">25–30 €</option>
-                    <option value="30+">30 €+</option>
-                  </select>
-                </div>
-                <div>
-                  <Label htmlFor="group_size" className="text-sm">
-                    Con quante persone verresti? *
-                  </Label>
-                  <select
-                    id="group_size"
-                    name="group_size"
-                    required
-                    defaultValue=""
-                    className="mt-2 flex h-12 w-full rounded-xl border border-border bg-background/80 px-4 text-base"
-                  >
-                    <option value="" disabled>
-                      Seleziona il gruppo
-                    </option>
-                    <option value="solo">Da solo</option>
-                    <option value="2-3">2–3 persone</option>
-                    <option value="4-6">4–6 persone</option>
-                    <option value="6+">6+ persone</option>
-                  </select>
-                </div>
+
+                <SelectField
+                  id="price_range"
+                  name="price_range"
+                  label="Quanto pagheresti per una sessione?"
+                  options={priceOptions}
+                  required
+                  placeholder="Seleziona una fascia"
+                />
+
+                <SelectField
+                  id="group_size"
+                  name="group_size"
+                  label="Con quante persone verresti?"
+                  options={groupOptions}
+                  required
+                  placeholder="Seleziona il gruppo"
+                />
+
+                <SelectField
+                  id="booking_intent"
+                  name="booking_intent"
+                  label="Se aprissimo domani, prenoteresti?"
+                  options={bookingOptions}
+                  required
+                  placeholder="Seleziona una risposta"
+                />
+
+                <SelectField
+                  id="zone"
+                  name="zone"
+                  label="Da quale zona vieni?"
+                  options={zoneOptions}
+                  optional
+                  placeholder="Seleziona la zona"
+                />
               </div>
 
               <input
