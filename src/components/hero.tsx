@@ -22,7 +22,7 @@ export function Hero() {
         loop
         playsInline
         preload="auto"
-        className="absolute inset-0 z-0 h-full w-full origin-center scale-[0.78] object-cover object-[50%_35%] sm:scale-90 sm:object-[50%_45%] md:inset-x-0 md:top-14 md:bottom-0 md:h-[115%] md:scale-100 md:object-[50%_62%]"
+        className="absolute inset-0 z-0 h-full w-full min-h-full min-w-full object-cover object-[50%_38%] sm:object-[50%_45%] md:inset-x-0 md:top-14 md:bottom-0 md:h-[115%] md:object-[50%_62%]"
         src="/hero.mp4"
         aria-hidden
       />
@@ -96,7 +96,7 @@ export function Hero() {
       <div className="pointer-events-none absolute inset-0 z-[1]">
         <div className="absolute inset-0 bg-black/50" />
         <div className="absolute inset-0 bg-gradient-to-b from-background/85 via-background/55 to-background/90" />
-        <div className="absolute inset-0 bg-gradient-to-r from-background/80 via-transparent to-background/80" />
+        <div className="absolute inset-0 bg-gradient-to-r from-transparent via-transparent to-transparent md:from-background/80 md:via-transparent md:to-background/80" />
         <div className="absolute inset-0 bg-primary/10 mix-blend-overlay" />
         <div className="absolute inset-0 grid-bg opacity-25" />
       </div>

@@ -7,7 +7,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Container } from "@/components/section";
-import { WAITLIST_DISCOUNT } from "@/components/waitlist-cta";
+import { FORMSPREE_ENDPOINT, WAITLIST_DISCOUNT } from "@/components/waitlist-cta";
 
 const perks = [
   "Sconto riservato alla prima sessione",
@@ -29,12 +29,7 @@ export function WaitlistForm() {
     const form = e.currentTarget;
     const data = new FormData(form);
 
-    const endpoint = process.env.NEXT_PUBLIC_FORMSPREE_ENDPOINT;
-    if (!endpoint) {
-      setError("Configura NEXT_PUBLIC_FORMSPREE_ENDPOINT in .env.local");
-      setLoading(false);
-      return;
-    }
+    const endpoint = FORMSPREE_ENDPOINT;
 
     data.set("_subject", "RC Racing Arena — Lista d'attesa");
     data.set("type", "waitlist");

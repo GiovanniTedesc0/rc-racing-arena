@@ -6,6 +6,10 @@ import { cn } from "@/lib/utils";
 export const WAITLIST_DISCOUNT =
   "Sconto di lancio riservato sulla prima sessione";
 
+export const FORMSPREE_ENDPOINT =
+  process.env.NEXT_PUBLIC_FORMSPREE_ENDPOINT ??
+  "https://formspree.io/f/mqevedkq";
+
 type WaitlistCtaProps = {
   className?: string;
   size?: "default" | "lg" | "xl" | "2xl";
